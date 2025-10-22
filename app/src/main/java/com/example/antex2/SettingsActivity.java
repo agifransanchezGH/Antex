@@ -58,7 +58,9 @@ public class SettingsActivity extends AppCompatActivity {
 
     private void aplicarFiltroPorDias() {
         String selected = spDaysLimit.getSelectedItem().toString();
-        int days = Integer.parseInt(selected);
+        String numericPart = selected.split(" ")[0]; // toma solo el número
+        int days = Integer.parseInt(numericPart);
+
         long cutOff = System.currentTimeMillis() - (days * 24L * 60 * 60 * 1000);
 
         List<Expense> actuales = ExpenseRepository.getExpenses();
@@ -80,7 +82,7 @@ public class SettingsActivity extends AppCompatActivity {
         FileHelper.saveExpenses(this, filtrados);
 
         Toast.makeText(this, "Gastos antiguos eliminados", Toast.LENGTH_SHORT).show();
-        irAMainActivity();
+
     }
 
     private void confirmarEliminacionTotal() {
