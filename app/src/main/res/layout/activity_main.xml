@@ -33,7 +33,6 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginEnd="12dp"
-            android:scaleType="centerInside"
             android:src="@mipmap/ic_launcher" />
 
         <LinearLayout
@@ -64,10 +63,10 @@
             android:id="@+id/ib_settings"
             android:layout_width="24dp"
             android:layout_height="24dp"
-            android:onClick="goToSettings"
             android:padding="4dp"
             android:src="@drawable/ic_settings"
-            android:background="@color/white"/>
+            android:background="@color/white"
+            tools:ignore="OnClick" />
 
         </LinearLayout>
 
@@ -231,5 +230,18 @@
         android:textStyle="bold"
         android:layout_marginTop="20dp"
         />
+
+        <Button
+            android:id="@+id/expenses_history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_primary_background"
+            android:gravity="center"
+            android:text="Historial de gastos"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            />
     </LinearLayout>
 </ScrollView>

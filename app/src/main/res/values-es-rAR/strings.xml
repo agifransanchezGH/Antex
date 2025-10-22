@@ -1,51 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- App -->
     <string name="app_name">Antex</string>
+    <string name="logo_antex">Logo Antex</string>
+
+    <!-- Pantalla principal -->
     <string name="expense_control">Control de expensas</string>
     <string name="register">Registro</string>
     <string name="summary">Resumen</string>
-    <string name="register_expense">+ Registrar Expensa</string>
+    <string name="goBack">Volver</string>
+    <string name="return_button">Volver</string>
+    <string name="register_expense">+ Registrar expensa</string>
     <string name="amount">Cantidad</string>
     <string name="amount_hint">0.00</string>
     <string name="category">Categoría</string>
-    <string name="select_category">Seleccionar categoría</string>
+    <string name="select_category">Seleccione una categoría</string>
     <string name="description">Descripción</string>
-    <string name="description_hint">Escriba una descripción breve...</string>
+    <string name="description_hint">Escriba una descripción breve…</string>
     <string name="save_expense">Guardar gasto</string>
+
+    <!-- Resumen -->
     <string name="total_spent">Total gastado</string>
-    <string name="expenses_registered">{0} de gastos registrados</string>
+    <string name="expenses_registered">{0} gastos registrados</string>
     <string name="expenses_registered_default">0 gastos registrados</string>
     <string name="top_category">Categoría principal</string>
     <string name="percentage_of_total">% del total</string>
     <string name="category_breakdown">Desglose por categoría</string>
     <string name="recent_expenses">Gastos recientes</string>
     <string name="no_data">Sin datos</string>
-    <string name="welcome_title">Bienvenido a Antex!</string>
+
+    <!-- Bienvenida -->
+    <string name="welcome_title">¡Bienvenido a Antex!</string>
     <string name="welcome_subtitle">Controle sus gastos de manera sencilla y eficiente</string>
     <string name="quick_add">Agregar gasto</string>
     <string name="quick_view">Ver resumen</string>
 
+    <!-- Categorías -->
     <string-array name="category_expense">
-        <item>Comida</item>>
-        <item>Transporte</item>>
-        <item>Entretenimiento</item>>
-        <item>Salud</item>>
-        <item>Servicios</item>>
-        <item>Educación</item>>
-        <item>Compras</item>>
-        <item>Otros</item>>
+        <item>Seleccione una categoría</item>
+        <item>Comida</item>
+        <item>Transporte</item>
+        <item>Entretenimiento</item>
+        <item>Salud</item>
+        <item>Servicios</item>
+        <item>Educación</item>
+        <item>Compras</item>
+        <item>Otros</item>
     </string-array>
 
+    <!-- Mensajes -->
     <string name="expense_saved">Gasto guardado con éxito</string>
     <string name="expense_deleted">Gasto eliminado</string>
+
+    <!-- Errores -->
     <string name="error_amount_required">Se requiere el monto</string>
     <string name="error_amount_positive">El monto debe ser mayor a 0</string>
-    <string name="error_amount_invalid">Formato de monto invalido</string>
-    <string name="error_category_required">Seleccionar categoría</string>
-    <string name="error_description_required">Se requre una descripción</string>
+    <string name="error_amount_invalid">Formato de monto inválido</string>
+    <string name="error_category_required">Debe seleccionar una categoría</string>
+    <string name="error_description_required">Se requiere una descripción</string>
+    <string name="error_amount_empty">Todos los campos son obligatorios</string>
+
+    <!-- Configuración -->
     <string name="settings">Configuración</string>
     <string name="expiration_settings">Configuración de caducidad</string>
-    <string name="expiration_description">Los gastos seran eliminados automaticamente luego de la cantidad de días seleccionados</string>
+    <string name="expiration_description">Los gastos serán eliminados automáticamente luego de la cantidad de días seleccionados</string>
     <string name="expiration_days_format">% de días</string>
     <string name="data_management">Gestión de datos</string>
     <string name="clear_all_data">Borrar todos los gastos</string>
@@ -54,11 +73,8 @@
     <string name="data_cleared">Datos borrados</string>
     <string name="keep_expense_for_the_day">Conservar gastos (por días):</string>
     <string name="save_configuration">Guardar configuración</string>
-    <string name="logo_antex">Logo Antex</string>
-    <item name="tv_description" type="id" />
-    <string name="error_amount_empty">Todos los campos son obligatorios</string>
 
-    <!-- Days -->
+    <!-- Días -->
     <string-array name="days_options">
         <item>1 Día</item>
         <item>3 Días</item>
@@ -66,5 +82,8 @@
         <item>15 Días</item>
         <item>30 Días</item>
     </string-array>
+
+    <!-- IDs -->
+    <item name="tv_description" type="id" />
 
 </resources>

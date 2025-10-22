@@ -22,8 +22,8 @@ public class FileHelper {
         gson = new Gson();
 
         try (FileInputStream fis = context.openFileInput("expenses.json");
-                InputStreamReader isr = new InputStreamReader(fis);
-                BufferedReader reader = new BufferedReader(isr)) {
+             InputStreamReader isr = new InputStreamReader(fis);
+             BufferedReader reader = new BufferedReader(isr)) {
 
             Type tipoLista = new TypeToken<List<Expense>>() {}.getType();
             Expenses = gson.fromJson(reader, tipoLista);

@@ -12,28 +12,34 @@ public class MyApp extends Application {
     public void onCreate() {
         super.onCreate();
 
-        // Cargar gastos desde archivo
-        List<Expense> expenses = FileHelper.uploadExpenses(this);
+        List<Expense> allExpenses = FileHelper.uploadExpenses(this);
+        int daysLimit = getDaysLimitFromPrefs();
 
-        // Leer límite de días desde SharedPreferences
+        List<Expense> filteredExpenses = filterExpensesByDaysLimit(allExpenses, daysLimit);
+        updateRepository(filteredExpenses);
+    }
+
+    private int getDaysLimitFromPrefs() {
         SharedPreferences prefs = getSharedPreferences("config", MODE_PRIVATE);
-        int daysLimit = prefs.getInt("days_limit", -1); // -1 si no está definido
+        return prefs.getInt("days_limit", -1);
+    }
 
-        List<Expense> filtrados = new ArrayList<>();
-        if (daysLimit > 0) {
-            long cutoff = System.currentTimeMillis() - (daysLimit * 24 * 60 * 60 * 1000L);
-            for (Expense e : expenses) {
-                if (e.getTimestamp() >= cutoff) {
-                    filtrados.add(e);
-                }
+    private List<Expense> filterExpensesByDaysLimit(List<Expense> expenses, int daysLimit) {
+        if (daysLimit <= 0) return expenses;
+
+        long cutoff = System.currentTimeMillis() - (daysLimit * 24L * 60 * 60 * 1000);
+        List<Expense> filtered = new ArrayList<>();
+        for (Expense e : expenses) {
+            if (e.getTimestamp() >= cutoff) {
+                filtered.add(e);
             }
-        } else {
-            filtrados = expenses; // sin filtro
         }
+        return filtered;
+    }
 
-        // Guardar en el repositorio
+    private void updateRepository(List<Expense> expenses) {
         ExpenseRepository.clearExpenses();
-        for (Expense e : filtrados) {
+        for (Expense e : expenses) {
             ExpenseRepository.addExpense(e);
         }
     }

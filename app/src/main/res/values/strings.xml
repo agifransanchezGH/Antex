@@ -6,6 +6,7 @@
     <!-- Navigation -->
     <string name="register">Register</string>
     <string name="summary">Summary</string>
+    <string name="return_button">Return</string>
 
     <!-- Register Expense -->
     <string name="register_expense">+ Register Expense</string>
@@ -35,6 +36,7 @@
 
     <!-- Categories -->
     <string-array name="category_expense">
+        <item>Select a category</item>
         <item>Food</item>
         <item>Transport</item>
         <item>Entertainment</item>

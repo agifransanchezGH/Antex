@@ -1,10 +1,5 @@
 package com.example.antex2;
 
-
-
-
-import static android.provider.Settings.System.getString;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -12,39 +7,47 @@ import java.util.Map;
 
 public class ExpenseRepository {
 
-    private static List<Expense> expenseList = new ArrayList<Expense>();
+    private static final List<Expense> expenseList = new ArrayList<>();
 
-    public static void  addExpense(Expense expense) {
+    public static void addExpense(Expense expense) {
         expenseList.add(expense);
     }
 
-    public static List<Expense> getExpenses(){
-        return expenseList;
+    public static List<Expense> getExpenses() {
+        return new ArrayList<>(expenseList); // protección contra modificación externa
     }
 
-    public static void clearExpenses(){
+    public static void clearExpenses() {
         expenseList.clear();
     }
 
-    public static String getTopCategory(){
-        Map<String, Double>  accumulated = new HashMap<String, Double>();
+    public static String getTopCategory() {
+        if (expenseList.isEmpty()) return "Sin datos";
 
+        Map<String, Double> totalsByCategory = calculateTotalsByCategory();
+        return findCategoryWithMaxTotal(totalsByCategory);
+    }
+
+    private static Map<String, Double> calculateTotalsByCategory() {
+        Map<String, Double> totals = new HashMap<>();
         for (Expense expense : expenseList) {
             String category = expense.getCategory();
-            double amount = accumulated.getOrDefault(category, 0.0);
-            accumulated.put(category, amount + expense.getAmount());
+            double updatedTotal = totals.getOrDefault(category, 0.0) + expense.getAmount();
+            totals.put(category, updatedTotal);
         }
+        return totals;
+    }
 
+    private static String findCategoryWithMaxTotal(Map<String, Double> totals) {
         String topCategory = "Sin datos";
-        Double max = 0.0;
+        double maxTotal = 0.0;
 
-        for (Map.Entry<String, Double> entry : accumulated.entrySet()) {
-            if (entry.getValue() > max) {
-                max = entry.getValue();
+        for (Map.Entry<String, Double> entry : totals.entrySet()) {
+            if (entry.getValue() > maxTotal) {
+                maxTotal = entry.getValue();
                 topCategory = entry.getKey();
             }
         }
         return topCategory;
     }
-
 }

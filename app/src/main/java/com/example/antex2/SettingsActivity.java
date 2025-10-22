@@ -5,17 +5,12 @@ import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.Spinner;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
-
-import com.example.antex2.Expense;
-import com.example.antex2.ExpenseRepository;
-import com.example.antex2.FileHelper;
-import com.example.antex2.MainActivity;
-import com.example.antex2.R;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -24,6 +19,9 @@ public class SettingsActivity extends AppCompatActivity {
 
     private Spinner spDaysLimit;
     private Button btnApplyLimit, btnClearAll;
+
+    private ImageButton btnBack;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -39,6 +37,7 @@ public class SettingsActivity extends AppCompatActivity {
         spDaysLimit = findViewById(R.id.sp_days_limit);
         btnApplyLimit = findViewById(R.id.btn_apply_limit);
         btnClearAll = findViewById(R.id.btn_clear_all);
+        btnBack = findViewById(R.id.return_button);
     }
 
     private void configurarSpinner() {
@@ -54,6 +53,7 @@ public class SettingsActivity extends AppCompatActivity {
     private void configurarBotones() {
         btnApplyLimit.setOnClickListener(v -> aplicarFiltroPorDias());
         btnClearAll.setOnClickListener(v -> confirmarEliminacionTotal());
+        btnBack.setOnClickListener(v -> irAMainActivity());
     }
 
     private void aplicarFiltroPorDias() {
@@ -104,4 +104,6 @@ public class SettingsActivity extends AppCompatActivity {
         overridePendingTransition(0, 0);
         finish();
     }
+
+
 }

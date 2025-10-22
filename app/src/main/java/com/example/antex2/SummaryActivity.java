@@ -128,7 +128,7 @@ public class SummaryActivity extends AppCompatActivity {
 
         List<Expense> recientes = gastos.size() > 5 ? gastos.subList(0, 5) : gastos;
         rvRecientes.setLayoutManager(new LinearLayoutManager(this));
-        rvRecientes.setAdapter(new ExpenseAdapter(recientes, false));
+        rvRecientes.setAdapter(new ExpenseAdapter(recientes, true));
     }
 
     private void mostrarCategoriaPrincipal(List<Expense> gastos) {

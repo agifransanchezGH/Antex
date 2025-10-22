@@ -4,32 +4,73 @@
     android:layout_height="match_parent"
     xmlns:tools="http://schemas.android.com/tools"
     android:orientation="vertical"
-    android:gravity="center"
+    android:layout_gravity="center"
     android:padding="24dp"
     tools:context=".SettingsActivity">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center|start"
+        >
+
+        <ImageButton
+            android:id="@+id/return_button"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:background="@color/background_color"
+            android:src="@drawable/outline_arrow_back_24"/>
+
+        <TextView
+            android:id="@+id/return_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:gravity="center"
+            android:text="@string/return_button"
+            android:textSize="25sp"
+            tools:ignore="TextViewEdits"
+            android:textColor="@color/background_color_dark"
+            />
+    </LinearLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
+        android:layout_gravity="center"
         >
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/background_color_dark"
-            android:text="@string/expiration_description"
-            android:textSize="20sp"
-            android:textAlignment="center"
             android:background="@color/white"
             android:padding="16dp"
-            />
+            android:text="@string/expiration_description"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textColor="@color/background_color_dark"
+            android:textSize="20sp" />
 
         <Spinner
             android:id="@+id/sp_days_limit"
-            android:layout_width="match_parent"
-            android:layout_height="39dp"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_margin="20dp"
+            android:background="@color/white"
+            android:gravity="center"
             />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
         <Button
             android:id="@+id/btn_apply_limit"
@@ -42,6 +83,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Borrar todos los gastos" />
+
     </LinearLayout>
+
 
 </LinearLayout>
