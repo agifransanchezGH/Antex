@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antex</string>
+    <string name="expense_control">Expense Control</string>
+
+    <!-- Navigation -->
+    <string name="register">Register</string>
+    <string name="summary">Summary</string>
+
+    <!-- Register Expense -->
+    <string name="register_expense">+ Register Expense</string>
+    <string name="amount">Amount</string>
+    <string name="amount_hint">0.00</string>
+    <string name="category">Category</string>
+    <string name="select_category">Select a category</string>
+    <string name="description">Description</string>
+    <string name="description_hint">Write a brief description…</string>
+    <string name="save_expense">Save Expense</string>
+
+    <!-- Summary -->
+    <string name="total_spent">Total Spent</string>
+    <string name="expenses_registered">{0} expenses registered</string>
+    <string name="expenses_registered_default">0 expenses registered</string>
+    <string name="top_category">Top Category</string>
+    <string name="percentage_of_total">% Of Total</string>
+    <string name="category_breakdown">Breakdown by Category</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="no_data">No data</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Welcome to Antex!</string>
+    <string name="welcome_subtitle">Control your expenses in a simple and efficient way</string>
+    <string name="quick_add">Add Expense</string>
+    <string name="quick_view">View Summary</string>
+
+    <!-- Categories -->
+    <string-array name="category_expense">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Services</item>
+        <item>Shopping</item>
+        <item>Other</item>
+    </string-array>>
+
+    <!-- Messages -->
+    <string name="expense_saved">Expense saved successfully</string>
+    <string name="expense_deleted">Expense deleted</string>
+
+
+    <!-- Errors -->
+    <string name="error_amount_required">Amount is required</string>
+    <string name="error_amount_positive">Amount must be greater than 0</string>
+    <string name="error_amount_invalid">Invalid amount format</string>
+    <string name="error_category_required">Select a category</string>
+    <string name="error_description_required">Description is required</string>
+    <string name="error_amount_empty">All fields are required</string>
+
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="expiration_settings">Expiration Settings</string>
+    <string name="expiration_description">Expenses will be automatically deleted after the selected number of days</string>
+    <string name="expiration_days_format">%d days</string>
+    <string name="data_management">Data Management</string>
+    <string name="clear_all_data">Clear All Expenses</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="data_cleared">Data cleared</string>
+    <string name="keep_expense_for_the_day">Keep expense (for the day)</string>
+    <string name="save_configuration">Save configuration</string>
+    <string name="logo_antex">Antex logo</string>
+
+    <!-- IDs -->
+    <item name="tv_description" type="id" />
+
+    <!-- Days -->
+    <string-array name="days_options">
+        <item>1 day</item>
+        <item>3 days</item>
+        <item>7 days</item>
+        <item>15 days</item>
+        <item>30 days</item>
+    </string-array>
+
+</resources>
