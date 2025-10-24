@@ -9,7 +9,6 @@
     <string name="expense_control">Control de expensas</string>
     <string name="register">Registro</string>
     <string name="summary">Resumen</string>
-    <string name="goBack">Volver</string>
     <string name="return_button">Volver</string>
     <string name="register_expense">+ Registrar expensa</string>
     <string name="amount">Cantidad</string>
@@ -54,6 +53,7 @@
     <string name="expense_deleted">Gasto eliminado</string>
 
     <!-- Errores -->
+    <string name="cancel">Cancelar</string>
     <string name="error_amount_required">Se requiere el monto</string>
     <string name="error_amount_positive">El monto debe ser mayor a 0</string>
     <string name="error_amount_invalid">Formato de monto inválido</string>
@@ -73,7 +73,7 @@
     <string name="data_cleared">Datos borrados</string>
     <string name="keep_expense_for_the_day">Conservar gastos (por días):</string>
     <string name="save_configuration">Guardar configuración</string>
-
+    <string name="porcent">0%</string>
     <!-- Días -->
     <string-array name="days_options">
         <item>1 Día</item>
@@ -85,5 +85,7 @@
 
     <!-- IDs -->
     <item name="tv_description" type="id" />
-
+    <string name="confirm_elimination">Confirmar eliminación</string>
+    <string name="confirm_elimination_message">¿Estas seguro de que quieres eliminar los gastos?</string>
+    <string name="confirm">Confirmar</string>
 </resources>

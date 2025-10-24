@@ -5,8 +5,19 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Repositorio singleton que maneja la colección de gastos en memoria.
+ * Provee métodos para agregar, obtener y limpiar la lista de gastos.
+ * Este repositorio mantiene los gastos en memoria durante la ejecución de la app.
+ * La persistencia a largo plazo se maneja a través de {@link FileHelper}.
+ *
+ * @author Antex2
+ * @version 1.0
+ * @see Expense
+ * @see FileHelper
+ */
 public class ExpenseRepository {
-
+    /** Lista estática que almacena todos los gastos en memoria */
     private static final List<Expense> expenseList = new ArrayList<>();
 
     public static void addExpense(Expense expense) {

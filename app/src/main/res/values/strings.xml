@@ -50,6 +50,10 @@
     <!-- Messages -->
     <string name="expense_saved">Expense saved successfully</string>
     <string name="expense_deleted">Expense deleted</string>
+    <string name="confirm_elimination">Confirm elimination</string>
+    <string name="confirm_elimination_message">Are you sure you want to delete the expenses?</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
 
 
     <!-- Errors -->
@@ -86,5 +90,6 @@
         <item>15 days</item>
         <item>30 days</item>
     </string-array>
+    <string name="porcent">0%</string>
 
 </resources>
