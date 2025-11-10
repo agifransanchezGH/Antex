@@ -67,8 +67,8 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         configurarPantallaCompleta();
         setContentView(R.layout.activity_main);
-        aplicarInsets();
 
+        aplicarInsets();
         inicializarVistas();
         configurarSpinner();
         configurarBotones();

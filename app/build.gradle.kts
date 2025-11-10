@@ -1,5 +1,9 @@
 import org.gradle.kotlin.dsl.invoke
 
+lateinit var archivesBaseName: kotlin.String
+
+
+
 plugins {
     alias(libs.plugins.android.application)
 }
@@ -7,6 +11,7 @@ plugins {
 android {
     namespace = "com.example.antex2"
     compileSdk = 36
+    archivesBaseName = "Antex"
 
     defaultConfig {
         applicationId = "com.example.antex2"
